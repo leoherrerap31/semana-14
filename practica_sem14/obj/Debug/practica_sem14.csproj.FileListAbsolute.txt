@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\sem14\practica_sem14\bin\Debug\practica_sem14.exe.config
+C:\Users\UPN\Desktop\sem14\practica_sem14\bin\Debug\practica_sem14.exe
+C:\Users\UPN\Desktop\sem14\practica_sem14\bin\Debug\practica_sem14.pdb
+C:\Users\UPN\Desktop\sem14\practica_sem14\obj\Debug\practica_sem14.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\sem14\practica_sem14\obj\Debug\practica_sem14.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\sem14\practica_sem14\obj\Debug\practica_sem14.exe
+C:\Users\UPN\Desktop\sem14\practica_sem14\obj\Debug\practica_sem14.pdb
+C:\Users\UPN\Desktop\sem14\practica_sem14\obj\Debug\practica_sem14.exe.config

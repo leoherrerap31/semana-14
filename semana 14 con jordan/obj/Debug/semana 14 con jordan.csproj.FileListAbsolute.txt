@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\sem14\semana 14 con jordan\obj\Debug\semana 14 con jordan.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\sem14\semana 14 con jordan\obj\Debug\semana 14 con jordan.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\sem14\semana 14 con jordan\bin\Debug\semana 14 con jordan.exe.config
+C:\Users\UPN\Desktop\sem14\semana 14 con jordan\bin\Debug\semana 14 con jordan.exe
+C:\Users\UPN\Desktop\sem14\semana 14 con jordan\bin\Debug\semana 14 con jordan.pdb
+C:\Users\UPN\Desktop\sem14\semana 14 con jordan\obj\Debug\semana 14 con jordan.exe
+C:\Users\UPN\Desktop\sem14\semana 14 con jordan\obj\Debug\semana 14 con jordan.pdb
